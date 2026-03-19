@@ -1,0 +1,38 @@
+﻿
+> lesson_05-frontend@0.1.0 build
+> react-scripts build
+
+Creating an optimized production build...
+npm : Browserslist: caniuse-lite is outdated. Please run:
+At C:\Users\Hp\AppData\Local\Temp\ps-script-a88f2a77-9e14-4078-a762-83275cbb2a38.ps1:99 char:36
++ cd D:\FRONTEND\lesson_05-frontend; npm run build 2>&1 | out-file -enc ...
++                                    ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Browserslist: c...ed. Please run::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Compiled successfully.
+
+File sizes after gzip:
+
+  109.9 kB  build\static\js\main.3168fec9.js
+  2.92 kB   build\static\js\496.1b093a0b.chunk.js
+  1.62 kB   build\static\css\main.45b74389.css
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The build folder is ready to be deployed.
+You may serve it with a static server:
+
+  npm install -g serve
+  serve -s build
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+
