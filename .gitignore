@@ -22,3 +22,6 @@ yarn-error.log*
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Any backed-up nested git metadata
+**/.git_inner_backup/
